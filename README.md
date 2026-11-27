@@ -19,8 +19,16 @@ npm install
 
 ## Start the server
 
+Standard mode:
+
 ```bash
-node src/app.js
+npm start
+```
+
+Development mode with automatic restart:
+
+```bash
+npm run dev
 ```
 
 The server runs at http://localhost:3000.
